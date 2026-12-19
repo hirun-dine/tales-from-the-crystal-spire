@@ -160,7 +160,7 @@ charadex.page.abilities = {
 };
 
 
-/* Prompts
+/* Prompts (Endeavours)
 /* --------------------------------------------------------------- */
 charadex.page.prompts = {
 
@@ -172,7 +172,7 @@ charadex.page.prompts = {
   sort: {
     toggle: true,
     key: "enddate",
-    order: "asc",
+    order: "desc",
     parameters: []
   },
 
@@ -190,9 +190,9 @@ charadex.page.prompts = {
   },
 
   fauxFolder: {
-    toggle: false,
-    folderProperty: '',
-    parameters: [],
+    toggle: true,
+    folderProperty: 'Status',
+    parameters: charadex.sheet.options.promptStatus,
   },
 
   search: {
