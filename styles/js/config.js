@@ -39,6 +39,7 @@ charadex.sheet = {
     skills:        "skills",
     codex:         "codex",
     staff:         "mods",
+    bestiary:      "bestiary",
   },
 
   options: {
@@ -255,6 +256,54 @@ charadex.page.codex = {
 
 };
 
+
+/* Animal dex
+/* --------------------------------------------------------------- */
+charadex.page.bestiary = {
+
+  sheetPage: charadex.sheet.pages.bestiary,
+  sitePage: 'bestiary',
+  dexSelector: 'charadex',
+  profileProperty: 'creature',
+
+  sort: {
+    toggle: true,
+    key: "id",
+    order: "asc",
+    parameters: []
+  },
+
+  pagination: {
+    toggle: true,
+    bottomToggle: true,
+    amount: 24,
+  },
+
+  filters: {
+    toggle: false,
+    parameters: {
+      'Type': charadex.sheet.options.traitTypes,
+      'Rarity': charadex.sheet.options.rarity,
+    }
+  },
+
+  fauxFolder: {
+    toggle: false,
+    folderProperty: 'Type',
+    parameters: charadex.sheet.options.traitTypes,
+  },
+
+  search: {
+    toggle: true,
+    filterToggle: true,
+    parameters: ['All', 'Creature']
+  },
+
+  prevNext: {
+    toggle: true,
+  },
+
+};
 
 /* Staff
 /* --------------------------------------------------------------- */
