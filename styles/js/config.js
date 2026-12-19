@@ -49,6 +49,7 @@ charadex.sheet = {
     species: ['All', 'Human', 'Dragon', 'Other'],
     itemTypes: ['All', 'Token of Divinity', 'Currency', 'Raw Material', 'Object', 'Poison', 'Illness', 'Skymarks Item'],
     traitTypes: ['All', 'Draconic', 'Limited Trait', 'Riders Gift', 'Unique'],
+    promptStatus: ['All', 'Active', 'Concluded'],
     genre: ['All', 'People', 'Places', 'Culture and History', 'Creatures', 'Plants', 'Objects', 'Books and Writings']
 
   }
